@@ -2,7 +2,7 @@
 
 # 易希洋 · fengyue-xve
 
-**AI 应用开发 · Agent 工程 · Java 全栈开发**
+**AI 应用开发 · Agent 工程 · AI全栈开发**
 
 2027 届
 
